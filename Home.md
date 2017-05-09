@@ -3,7 +3,7 @@ Welcome to the JamaaSMPP wiki!
 # How-To Guide
 This is a copy-paste form <https://jamaasmpp.codeplex.com/wikipage?title=HowTo%20Guide>
 
-* [Connecting to an SMSC](Connecting-to-an-SMSC.md)
+* [Connecting to an SMSC](Connecting to an SMSC)
 * Sending & Receiving Messages
 * Sending Messages Asynchronously
 * Receiving Delivery Notifications
