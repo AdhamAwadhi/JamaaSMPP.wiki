@@ -6,5 +6,4 @@ Welcome to the JamaaSMPP wiki!
 * Sending & Receiving Messages
 * Sending Messages Asynchronously
 * Receiving Delivery Notifications
-* Support for Concatenated Messages
 * Multi-Threading Issues
