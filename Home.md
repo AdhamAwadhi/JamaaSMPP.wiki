@@ -1,6 +1,7 @@
 Welcome to the JamaaSMPP wiki!
 
 # How-To Guide
+This is a copy-paste form <https://jamaasmpp.codeplex.com/wikipage?title=HowTo%20Guide>
 
 * Connecting to an SMSC
 * Sending & Receiving Messages
