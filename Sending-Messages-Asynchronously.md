@@ -1,6 +1,6 @@
-For more information about receiving and sending messages synchronously, follow this guide [Sending & Receiving Messages](http://)
+For more information about receiving and sending messages synchronously, follow this guide [Sending & Receiving Messages](Sending-&-Receiving-Messages)
 
-Before you can start sending messages, you must first connect to an SMSC. For more information about connecting to an SMSC, read this guide [Connecting to an SMSC](http://)
+Before you can start sending messages, you must first connect to an SMSC. For more information about connecting to an SMSC, read this guide [Connecting to an SMSC](Connecting-to-an-SMSC)
 
 ### Sending messages asynchronously
 
